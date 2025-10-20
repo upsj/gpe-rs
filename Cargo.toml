@@ -8,7 +8,7 @@ bincode = "2.0.1"
 eframe = "0.32.3"
 egui = "0.32.3"
 #egui_plot = "0.33.0"
-egui_plot = { path = "../egui_plot/egui_plot" }
+egui_plot = { git = "https://github.com/upsj/egui_plot.git", branch = "gpe-commits" }
 evalexpr = "12.0.2"
 log = "0.4.28"
 plotters = "0.3.7"
